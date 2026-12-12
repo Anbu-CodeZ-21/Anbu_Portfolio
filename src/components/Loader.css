@@ -1,0 +1,16 @@
+.loader-overlay {
+  background-color: #06070b;
+}
+
+.loader-halo {
+  background: conic-gradient(from 0deg, #00d4ff, #ff2e88, #00d4ff);
+}
+
+.loader-sweep-track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.loader-sweep-bar {
+  background: linear-gradient(90deg, transparent 0%, #00d4ff 45%, #ff2e88 85%, transparent 100%);
+  box-shadow: 0 0 18px rgba(0, 212, 255, 0.6);
+}

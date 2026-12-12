@@ -1,0 +1,11 @@
+.about-info-card {
+  border: 1px solid rgba(0, 212, 255, 0.24);
+  background: linear-gradient(155deg, rgba(11, 13, 20, 0.92), rgba(6, 7, 11, 0.96));
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-info-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 46, 136, 0.6);
+  box-shadow: 0 12px 28px -12px rgba(0, 212, 255, 0.4);
+}

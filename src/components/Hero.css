@@ -1,0 +1,70 @@
+.hero-portrait-ring {
+  position: relative;
+  padding: 3px;
+  border-radius: 1.75rem;
+  background: linear-gradient(135deg, #00d4ff 0%, #ff2e88 52%, #00d4ff 100%);
+  background-size: 200% 200%;
+  animation: heroPortraitGlow 5.5s ease infinite;
+  box-shadow:
+    0 0 42px -6px rgba(0, 212, 255, 0.5),
+    0 0 46px -10px rgba(255, 46, 136, 0.45);
+}
+
+.hero-portrait-inner {
+  position: relative;
+  border-radius: calc(1.75rem - 3px);
+  overflow: hidden;
+  background-color: #06070b;
+  border: 2px solid #06070b;
+}
+
+.hero-portrait-img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-portrait-ring:hover .hero-portrait-img {
+  transform: scale(1.03);
+}
+
+/* Subtle light-sweep motion across the frame like an animated reel */
+.hero-light-sweep {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(0, 212, 255, 0.14) 48%,
+    rgba(255, 46, 136, 0.14) 54%,
+    transparent 70%
+  );
+  animation: portraitSweep 4.8s ease-in-out infinite;
+}
+
+@keyframes portraitSweep {
+  0% {
+    transform: translateX(-120%);
+  }
+  50%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+@keyframes heroPortraitGlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero-status-pill {
+  border: 1px solid rgba(0, 212, 255, 0.45);
+  background: rgba(6, 7, 11, 0.92);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.72);
+}

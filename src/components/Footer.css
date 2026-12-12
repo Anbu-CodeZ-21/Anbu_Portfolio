@@ -1,0 +1,18 @@
+.portfolio-footer {
+  border-top: 1px solid rgba(0, 212, 255, 0.22);
+  background-color: rgba(6, 7, 11, 0.9);
+  backdrop-filter: blur(18px);
+}
+
+.footer-social-btn {
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  background: rgba(11, 13, 20, 0.9);
+  color: #f8fafc;
+  transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.footer-social-btn:hover {
+  border-color: #ff2e88;
+  color: #ff2e88;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,38 @@
+.project-mockup-shell {
+  border: 1px solid rgba(0, 212, 255, 0.32);
+  background: linear-gradient(155deg, #0b0e18 0%, #06070b 65%, #130812 100%);
+}
+
+.project-badge-status {
+  border: 1px solid rgba(255, 46, 136, 0.45);
+  background: rgba(255, 46, 136, 0.14);
+  color: #f8fafc;
+}
+
+.project-tech-tag {
+  border: 1px solid rgba(0, 212, 255, 0.32);
+  background: rgba(0, 212, 255, 0.1);
+  color: #f8fafc;
+}
+
+.project-reel-scan {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 212, 255, 0.08) 50%,
+    transparent 100%
+  );
+  animation: reelScanY 3.8s linear infinite;
+}
+
+@keyframes reelScanY {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}

@@ -1,0 +1,21 @@
+.navbar-logo-badge {
+  border: 1px solid rgba(0, 212, 255, 0.5);
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.24), rgba(255, 46, 136, 0.24));
+}
+
+.navbar-active-pill {
+  background: linear-gradient(115deg, #00d4ff 0%, #ff2e88 100%);
+  box-shadow: 0 0 18px rgba(255, 46, 136, 0.45);
+}
+
+.navbar-hire-pill {
+  border: 1px solid rgba(255, 46, 136, 0.55);
+  background: rgba(255, 46, 136, 0.14);
+  color: #f8fafc;
+}
+
+.navbar-hire-pill:hover {
+  background: linear-gradient(115deg, #ff2e88 0%, #00d4ff 100%);
+  border-color: transparent;
+  box-shadow: 0 0 22px rgba(255, 46, 136, 0.5);
+}

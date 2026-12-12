@@ -1,0 +1,31 @@
+.contact-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  background-color: #06070b;
+  padding: 0.7rem 0.95rem;
+  font-size: 0.875rem;
+  color: #f8fafc;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-input::placeholder {
+  color: rgba(148, 163, 184, 0.55);
+}
+
+.contact-input:focus {
+  border-color: #ff2e88;
+  box-shadow: 0 0 18px rgba(255, 46, 136, 0.25);
+}
+
+.contact-info-link {
+  border: 1px solid rgba(0, 212, 255, 0.24);
+  background: rgba(6, 7, 11, 0.88);
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.contact-info-link:hover {
+  border-color: rgba(255, 46, 136, 0.55);
+  background: rgba(0, 212, 255, 0.08);
+}

@@ -1,0 +1,22 @@
+.skill-item-card {
+  border: 1px solid rgba(0, 212, 255, 0.24);
+  background: rgba(6, 7, 11, 0.92);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-item-card:hover {
+  transform: translateX(6px);
+  border-color: rgba(255, 46, 136, 0.6);
+  box-shadow: 0 8px 24px -10px rgba(0, 212, 255, 0.4);
+}
+
+.skill-icon-box {
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  background: rgba(0, 212, 255, 0.12);
+}
+
+.skill-category-bar {
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #00d4ff 0%, #ff2e88 100%);
+}
