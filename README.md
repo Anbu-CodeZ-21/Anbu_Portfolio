@@ -4,7 +4,7 @@ An interactive, non-scroll tabbed portfolio built with **React**, **Vite**, **Ta
 
 ## Features
 
-- **Non-Scroll Tabbed Stage Architecture**: Instant animated transitions between **Home**, **About**, **Skills**, **Projects**, **Education**, and **Contact** views with internal sub-tabs for **Achievements**, **Professional Strengths**, and **Training Program**.
+- **Smooth Scroll Architecture**: Sticky navigation tracking across **Home**, **About**, **Skills**, **Strengths**, **Projects**, **Education**, **Training**, **Achievements**, and **Contact** sections.
 - **Motion-Video Style Animations**: Smooth 60fps HTML5 `<canvas>` neon wave and particle field backdrop plus animated `LIVE MOTION PREVIEW` project reels with play/pause control.
 - **Fast Percentage-Free Intro**: ~750ms monogram reveal without loading percentage clutter.
 - **Reliable Bundled Portrait**: Loaded via Vite asset bundling (`src/assets/anbu-profile.jpg`) with a fallback to `./assets/anbu-profile.jpg` and relative `base: './'` in `vite.config.js`.

@@ -80,13 +80,13 @@ export default function Contact() {
   };
 
   return (
-    <section className="relative w-full py-6 sm:py-10">
+    <section id="contact" className="relative py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-8">
+        <div className="mb-12 text-center">
           <span className="font-mono-code text-xs font-semibold uppercase tracking-[0.26em] text-[#00D4FF]">
             GET IN TOUCH
           </span>
-          <h2 className="mt-1 font-display text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-5xl">
             Let&apos;s <span className="text-gradient-blue-rose">Connect</span>
           </h2>
         </div>

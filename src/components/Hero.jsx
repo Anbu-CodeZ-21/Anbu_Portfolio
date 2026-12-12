@@ -14,7 +14,7 @@ import { CERTIFICATIONS_COMPACT, PROFILE } from '../data/portfolioData';
 import { TechIcon } from './TechIcons';
 import './Hero.css';
 
-export default function Hero({ onNavigateTab }) {
+export default function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
   const [resumeNoticeOpen, setResumeNoticeOpen] = useState(false);
   const [checkingResume, setCheckingResume] = useState(false);
@@ -26,6 +26,11 @@ export default function Hero({ onNavigateTab }) {
     }, 2400);
     return () => clearInterval(interval);
   }, []);
+
+  const scrollToSection = (id) => {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
 
   const handleDownloadResume = async () => {
     setCheckingResume(true);
@@ -53,7 +58,10 @@ export default function Hero({ onNavigateTab }) {
   };
 
   return (
-    <section className="relative flex w-full items-center py-6 sm:py-10">
+    <section
+      id="home"
+      className="relative flex min-h-screen items-center pt-24 pb-16 sm:pt-32 sm:pb-24"
+    >
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-10">
           {/* Left Column: Core Identity & CTAs */}
@@ -165,7 +173,7 @@ export default function Hero({ onNavigateTab }) {
             >
               <button
                 type="button"
-                onClick={() => onNavigateTab('projects')}
+                onClick={() => scrollToSection('projects')}
                 className="btn-neon-rose inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-sm sm:w-auto"
               >
                 <span>View Projects</span>
@@ -184,7 +192,7 @@ export default function Hero({ onNavigateTab }) {
 
               <button
                 type="button"
-                onClick={() => onNavigateTab('contact')}
+                onClick={() => scrollToSection('contact')}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-[#0B0D14] px-6 py-3 text-sm font-semibold text-[#F8FAFC] transition hover:border-[#FF2E88] hover:text-[#FF2E88] sm:w-auto"
               >
                 <Mail className="h-4 w-4 text-[#FF2E88]" />

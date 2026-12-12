@@ -24,19 +24,19 @@ export default function ProfessionalSkills() {
     <section id="strengths" className="relative py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 22 }}
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.55 }}
-          className="mb-12 text-center sm:mb-14"
+          transition={{ duration: 0.5 }}
+          className="mb-12 text-center"
         >
-          <span className="font-mono-code text-xs font-semibold uppercase tracking-[0.28em] text-[#B7F500]">
+          <span className="font-mono-code text-xs font-semibold uppercase tracking-[0.28em] text-[#FF2E88]">
             WHAT I BRING
           </span>
           <h2 className="mt-3 font-display text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-5xl">
-            Professional <span className="text-gradient-lime-blue">Strengths</span>
+            Professional <span className="text-gradient-rose-blue">Strengths</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-sm text-[#9CA3AF] sm:text-base">
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-[#94A3B8] sm:text-base">
             Collaboration, communication, and analytical habits that power every build.
           </p>
         </motion.div>
@@ -44,7 +44,7 @@ export default function ProfessionalSkills() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {PROFESSIONAL_SKILLS.map((skill, idx) => {
             const Icon = SKILL_ICONS[skill.id] || Users;
-            const isLime = idx % 2 === 0;
+            const isRose = idx % 2 === 1;
             return (
               <motion.div
                 key={skill.id}
@@ -57,17 +57,17 @@ export default function ProfessionalSkills() {
                 <TiltCard
                   className="h-full"
                   innerClassName="p-6 sm:p-7 flex flex-col justify-between"
-                  glowColor={isLime ? 'rgba(183, 245, 0, 0.16)' : 'rgba(21, 94, 239, 0.22)'}
+                  glowColor={isRose ? 'rgba(255, 46, 136, 0.2)' : 'rgba(0, 212, 255, 0.2)'}
                 >
                   <div>
                     <div className="mb-5 flex items-center justify-between">
-                      <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#155EEF]/40 bg-[#155EEF]/15">
+                      <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#00D4FF]/35 bg-[#00D4FF]/10">
                         <Icon
                           className="h-5 w-5"
-                          style={{ color: isLime ? '#B7F500' : '#155EEF' }}
+                          style={{ color: isRose ? '#FF2E88' : '#00D4FF' }}
                         />
                       </div>
-                      <span className="font-mono-code text-xs font-semibold text-[#9CA3AF]">
+                      <span className="font-mono-code text-xs font-semibold text-[#94A3B8]">
                         0{idx + 1}
                       </span>
                     </div>
@@ -75,7 +75,7 @@ export default function ProfessionalSkills() {
                     <h3 className="font-display text-xl font-bold text-[#F8FAFC]">
                       {skill.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-[#9CA3AF]">
+                    <p className="mt-3 text-sm leading-relaxed text-[#94A3B8]">
                       {skill.description}
                     </p>
                   </div>

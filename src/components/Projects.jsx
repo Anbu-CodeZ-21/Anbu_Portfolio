@@ -20,14 +20,14 @@ export default function Projects() {
   const activeProject = PROJECTS.find((p) => p.id === selectedId) || PROJECTS[0];
 
   return (
-    <section className="relative w-full py-6 sm:py-10">
+    <section id="projects" className="relative py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
+        <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div>
             <span className="font-mono-code text-xs font-semibold uppercase tracking-[0.26em] text-[#00D4FF]">
               INTERACTIVE SHOWCASE
             </span>
-            <h2 className="mt-1 font-display text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-5xl">
               My <span className="text-gradient-blue-rose">Projects</span>
             </h2>
           </div>
