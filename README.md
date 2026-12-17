@@ -1,28 +1,17 @@
-# ANBU — Full Stack Developer Portfolio
+# Anbu A — 3D .NET Full Stack Developer Portfolio
 
-An interactive, non-scroll tabbed portfolio built with **React**, **Vite**, **Tailwind CSS**, **Framer Motion**, and **Lucide React** using a **Deep Black (`#06070B`)**, **Electric Neon Blue (`#00D4FF`)**, and **Neon Rose (`#FF2E88`)** aesthetic.
+Built with **React + Vite**, **Tailwind CSS**, **Three.js (`@react-three/fiber` & `@react-three/drei`)**, **Framer Motion**, and **Lucide React** in **Deep Midnight Navy (`#0A0F2C`)**, **Electric Violet (`#7C3AED`)**, and **Neon Cyan (`#22D3EE`)**.
 
-## Features
+## Images Setup
 
-- **Smooth Scroll Architecture**: Sticky navigation tracking across **Home**, **About**, **Skills**, **Strengths**, **Projects**, **Education**, **Training**, **Achievements**, and **Contact** sections.
-- **Motion-Video Style Animations**: Smooth 60fps HTML5 `<canvas>` neon wave and particle field backdrop plus animated `LIVE MOTION PREVIEW` project reels with play/pause control.
-- **Fast Percentage-Free Intro**: ~750ms monogram reveal without loading percentage clutter.
-- **Reliable Bundled Portrait**: Loaded via Vite asset bundling (`src/assets/anbu-profile.jpg`) with a fallback to `./assets/anbu-profile.jpg` and relative `base: './'` in `vite.config.js`.
+- `/public/images/profile.png` — Your profile photo (copied from your uploaded portrait).
+- `/public/images/project1.png`, `project2.png`, `project3.png` — Project screenshots (clean placeholder cards display automatically when missing).
+- `/public/Anbu_A_Resume.pdf` — Optional PDF for the **Download Resume** button.
 
-## Quick Start
+## Commands
 
 ```bash
 npm install
 npm run dev
-```
-
-## Production Build
-
-```bash
 npm run build
-npm run preview
 ```
-
-## Resume PDF Setup
-
-Place your actual resume file at `public/Anbu_A_Resume.pdf` to enable one-click download from the **Download Resume** button.

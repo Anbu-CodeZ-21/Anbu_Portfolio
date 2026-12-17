@@ -1,41 +1,37 @@
 import React, { useState } from 'react';
 import { AnimatePresence, MotionConfig } from 'framer-motion';
-import BackgroundEffects from './components/BackgroundEffects';
-import Loader from './components/Loader';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import TechnicalSkills from './components/TechnicalSkills';
-import ProfessionalSkills from './components/ProfessionalSkills';
-import Projects from './components/Projects';
-import Education from './components/Education';
-import Internship from './components/Internship';
-import Achievements from './components/Achievements';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import CursorGlow from './components/common/CursorGlow';
+import Loader from './components/common/Loader';
+import Navbar from './components/common/Navbar';
+import Footer from './components/common/Footer';
+import HeroSection from './components/sections/HeroSection';
+import AboutSection from './components/sections/AboutSection';
+import SkillsSection from './components/sections/SkillsSection';
+import ProjectsSection from './components/sections/ProjectsSection';
+import LearningJourneySection from './components/sections/LearningJourneySection';
+import EducationSection from './components/sections/EducationSection';
+import ContactSection from './components/sections/ContactSection';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative min-h-screen bg-[#06070B] text-[#F8FAFC] selection:bg-[#FF2E88]/35 selection:text-[#00D4FF]">
+      <div className="relative min-h-screen bg-[#0A0F2C] bg-navy-grid text-white selection:bg-[#7C3AED]/45 selection:text-[#22D3EE]">
         <AnimatePresence>{loading && <Loader onComplete={() => setLoading(false)} />}</AnimatePresence>
 
-        <BackgroundEffects />
+        <CursorGlow />
 
         <div className="relative z-10">
           <Navbar />
           <main>
-            <Hero />
-            <About />
-            <TechnicalSkills />
-            <ProfessionalSkills />
-            <Projects />
-            <Education />
-            <Internship />
-            <Achievements />
-            <Contact />
+            <HeroSection />
+            <AboutSection />
+            <SkillsSection />
+            <ProjectsSection />
+            <LearningJourneySection />
+            <EducationSection />
+            <ContactSection />
           </main>
           <Footer />
         </div>
