@@ -27,11 +27,11 @@ const INITIAL_FORM = {
 function Contact3DFallback() {
   return (
     <div className="flex h-full w-full flex-col items-center justify-center rounded-3xl border border-[#7C3AED]/35 bg-[#0A0F2C]/80 p-6 text-center">
-      <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#22D3EE]/50 bg-[#7C3AED]/20 font-display text-3xl font-bold text-gradient-violet-cyan shadow-[0_0_24px_rgba(34,211,238,0.35)]">
-        A
+      <div className="relative flex h-24 w-24 items-center justify-center rounded-2xl border-2 border-[#22D3EE]/60 bg-gradient-to-br from-[#7C3AED]/25 via-[#0A0F2C] to-[#22D3EE]/20 shadow-[0_0_28px_rgba(34,211,238,0.35)]">
+        <span className="font-display text-4xl font-bold text-white">A</span>
       </div>
       <div className="mt-3 font-mono-code text-xs text-[#22D3EE]">
-        Let&apos;s Build Something Together
+        Anbu A • Mirror Cube Monogram
       </div>
     </div>
   );
