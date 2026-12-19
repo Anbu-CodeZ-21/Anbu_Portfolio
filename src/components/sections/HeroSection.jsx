@@ -2,6 +2,7 @@ import React, { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowRight,
+  Award,
   Download,
   FileWarning,
   Github,
@@ -48,7 +49,7 @@ function useTypingRole(roles) {
   return roles[roleIdx].slice(0, charIdx);
 }
 
-export default function HeroSection() {
+export default function HeroSection({ onOpenCertificates }) {
   const typedText = useTypingRole(PROFILE.typingRoles);
   const pointerRef = useRef({ x: 0, y: 0 });
   const { webgl, isMobile, reducedMotion, ready } = useSceneCapabilities();
@@ -169,7 +170,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="mt-8 flex flex-col items-stretch justify-center gap-3.5 sm:flex-row sm:items-center lg:justify-start"
+              className="mt-8 flex flex-col items-stretch justify-center gap-3.5 sm:flex-row sm:flex-wrap sm:items-center lg:justify-start"
             >
               <a
                 href="#projects"
@@ -191,6 +192,15 @@ export default function HeroSection() {
               >
                 <Download className="h-4 w-4 text-[#22D3EE]" />
                 <span>{checkingResume ? 'Checking PDF...' : 'Download Resume'}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={onOpenCertificates}
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/20 px-7 py-3.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-[#22D3EE] hover:bg-[#7C3AED]/35 hover:shadow-[0_10px_26px_-8px_rgba(124,58,237,0.65)]"
+              >
+                <Award className="h-4 w-4 text-[#22D3EE]" />
+                <span>Certificates</span>
               </button>
             </motion.div>
 

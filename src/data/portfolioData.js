@@ -116,3 +116,128 @@ export const LEARNING_JOURNEY = {
   description: 'Frontend development work completed during my class.',
   url: 'https://anbu-codez-21.github.io/My-Frontend-class/',
 };
+
+export const CERTIFICATE_CATEGORIES = [
+  'All',
+  'Web Development',
+  'Achievement',
+  'Training',
+  'Data & Python',
+  'Academic',
+];
+
+export const CERTIFICATES = [
+  {
+    id: 'ibm-web-dev',
+    title: 'HTML, CSS, and JavaScript for Beginners',
+    subtitle: 'WD0102EN • IBM SkillsNetwork',
+    issuer: 'IBM Developer Skills Network / SLA Institute',
+    date: 'November 26, 2026',
+    category: 'Web Development',
+    file: `${BASE}certificates/ibm-html-css-js.pdf`,
+    isPdf: true,
+    verifyUrl:
+      'https://courses.slainstitute.skillsnetwork.site/certificates/cdc5b571e5544a82a2fd1e185b60c85d',
+    description:
+      'Earned the IBM SkillsNetwork (WD0102EN) credential through SLA Institute, demonstrating practical foundations in semantic HTML5 structure, responsive CSS3 styling, and core JavaScript web interactivity.',
+    highlights: ['HTML5 Semantics', 'CSS3 Layouts', 'JavaScript Fundamentals'],
+  },
+  {
+    id: 'sla-startup-empire',
+    title: 'Startup Empire Competition — Second Place',
+    subtitle: 'Team Bridge • Project Talara',
+    issuer: 'SLA Institute',
+    date: 'September 19, 2026',
+    category: 'Achievement',
+    file: `${BASE}certificates/sla-startup-empire.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Awarded Certificate of Achievement for securing Second Place among 25 competing teams at the Startup Empire Competition as part of Team Bridge (Project Talara), recognized for innovation, entrepreneurial thinking, and teamwork.',
+    highlights: ['2nd Place / 25 Teams', 'Entrepreneurship', 'Team Collaboration'],
+  },
+  {
+    id: 'sla-codeathon-2026',
+    title: 'SLA Codeathon 2026 — React Fullstack',
+    subtitle: 'Team 404 Not Founders',
+    issuer: 'SLA Institute',
+    date: '2026',
+    category: 'Achievement',
+    file: `${BASE}certificates/sla-codeathon-2026.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Presented a React Fullstack project as part of Team 404 Not Founders at SLA Codeathon 2026, recognized for technical execution, innovation, and team collaboration.',
+    highlights: ['React Fullstack', 'Team 404 Not Founders', 'Live Pitch'],
+  },
+  {
+    id: 'foursteps-ai-training',
+    title: 'Implementing AI Tools Using Digital Marketing',
+    subtitle: 'Hands-On Industry Training',
+    issuer: 'Foursteps Training Solutions, Chennai',
+    date: '02 June 2025 – 17 June 2025',
+    category: 'Training',
+    file: `${BASE}certificates/foursteps-ai-training.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Completed intensive hands-on training in Implementing AI Tools Using Digital Marketing, recognized for responsibility, coordination, communication skills, and strong attention to detail.',
+    highlights: ['AI Tools', 'Digital Marketing', 'Communication & Detail'],
+  },
+  {
+    id: 'infosys-eda',
+    title: 'Exploratory Data Analysis',
+    subtitle: 'Course Completion Certificate',
+    issuer: 'Infosys Springboard',
+    date: 'March 21, 2025',
+    category: 'Data & Python',
+    file: `${BASE}certificates/infosys-eda.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Completed the Exploratory Data Analysis certification on Infosys Springboard, covering data inspection, cleaning workflows, summary statistics, and pattern discovery.',
+    highlights: ['Data Inspection', 'Pattern Discovery', 'Analytical Thinking'],
+  },
+  {
+    id: 'infosys-intro-ds',
+    title: 'Introduction to Data Science',
+    subtitle: 'Course Completion Certificate',
+    issuer: 'Infosys Springboard',
+    date: 'March 21, 2025',
+    category: 'Data & Python',
+    file: `${BASE}certificates/infosys-intro-ds.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Completed the Introduction to Data Science course on Infosys Springboard, building core concepts across data pipelines, analytical reasoning, and real-world data science applications.',
+    highlights: ['Data Lifecycle', 'Analytics Concepts', 'Problem Solving'],
+  },
+  {
+    id: 'infosys-python-ds',
+    title: 'Python for Data Science',
+    subtitle: 'Course Completion Certificate',
+    issuer: 'Infosys Springboard',
+    date: 'March 21, 2025',
+    category: 'Data & Python',
+    file: `${BASE}certificates/infosys-python-ds.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Completed Python for Data Science on Infosys Springboard, strengthening Python programming fundamentals, data structures, and scripting for data analysis.',
+    highlights: ['Python Scripting', 'Data Structures', 'Data Analysis'],
+  },
+  {
+    id: 'bca-course-completion',
+    title: 'Bachelor of Computer Applications (BCA)',
+    subtitle: 'Course Completion Certificate (2023–2026)',
+    issuer: 'Sanghamam College of Arts and Science (Annamalai University)',
+    date: 'June 11, 2026',
+    category: 'Academic',
+    file: `${BASE}certificates/bca-course-completion.jpg`,
+    isPdf: false,
+    verifyUrl: null,
+    description:
+      'Official Course Completion Certificate from Sanghamam College of Arts and Science (affiliated to Annamalai University) confirming completion of the three-year BCA program (2023–2026).',
+    highlights: ['BCA Degree', '2023–2026 Batch', 'Annamalai University'],
+  },
+];

@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
+import { Award, Menu, X } from 'lucide-react';
 import { NAV_LINKS, PROFILE } from '../../data/portfolioData';
 
-export default function Navbar() {
+export default function Navbar({ onOpenCertificates }) {
   const [activeId, setActiveId] = useState('home');
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -81,7 +81,16 @@ export default function Navbar() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5">
+          <button
+            type="button"
+            onClick={onOpenCertificates}
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#7C3AED]/60 bg-[#7C3AED]/20 px-3.5 py-2 text-xs font-semibold text-white transition hover:border-[#22D3EE] hover:text-[#22D3EE]"
+          >
+            <Award className="h-3.5 w-3.5 text-[#22D3EE]" />
+            <span>Certificates</span>
+          </button>
+
           <a
             href="#contact"
             onClick={(e) => scrollTo(e, 'contact')}

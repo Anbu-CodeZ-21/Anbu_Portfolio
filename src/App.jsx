@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { AnimatePresence, MotionConfig } from 'framer-motion';
+import CertificatesModal from './components/common/CertificatesModal';
 import CursorGlow from './components/common/CursorGlow';
 import Loader from './components/common/Loader';
 import Navbar from './components/common/Navbar';
@@ -14,6 +15,7 @@ import ContactSection from './components/sections/ContactSection';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
+  const [certificatesOpen, setCertificatesOpen] = useState(false);
 
   return (
     <MotionConfig reducedMotion="user">
@@ -22,10 +24,15 @@ export default function App() {
 
         <CursorGlow />
 
+        <CertificatesModal
+          isOpen={certificatesOpen}
+          onClose={() => setCertificatesOpen(false)}
+        />
+
         <div className="relative z-10">
-          <Navbar />
+          <Navbar onOpenCertificates={() => setCertificatesOpen(true)} />
           <main>
-            <HeroSection />
+            <HeroSection onOpenCertificates={() => setCertificatesOpen(true)} />
             <AboutSection />
             <SkillsSection />
             <ProjectsSection />
